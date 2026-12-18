@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Compass",
+  "description": "Precision magnetic compass and dual-axis bullseye tilt level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

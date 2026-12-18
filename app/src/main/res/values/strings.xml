@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Meridian Compass</string>
+    <string name="heading_label">HEADING</string>
+    <string name="inclinometer_label">INCLINOMETER</string>
+    <string name="tilt_level_title">Tilt Level</string>
+    <string name="lat_label">LAT</string>
+    <string name="lon_label">LON</string>
+    <string name="axis_x_label">X</string>
+    <string name="axis_y_label">Y</string>
+    <string name="coord_unavailable">--.----</string>
+    <string name="location_tap_to_enable">Tap to enable GPS</string>
+    <string name="compass_dial_description">Compass dial with cardinal and intercardinal marks</string>
+    <string name="compass_view_description">Compass view</string>
+    <string name="tilt_level_view_description">Tilt level view</string>
+    <string name="bullseye_description">Bullseye tilt level target with X and Y axes</string>
+    <string name="sensor_unavailable_compass">Compass sensor unavailable on this device</string>
+    <string name="sensor_unavailable_tilt">Accelerometer sensor unavailable on this device</string>
+</resources>
